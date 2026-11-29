@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "40a8a505-b008-4a04-a8bd-eb8b5311fd2e",
-  "https://www.smh.com.au/rss/feed.xml": "40a8a505-b008-4a04-a8bd-eb8b5311fd2e",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-11-29/victorian-election-count-continues-coalition-historic-victory/107439982",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-260d-de3e-a7eb-e70d49d80000",
+  "https://www.theage.com.au/rss/feed.xml": "82880239-db46-4a64-bda6-0c0632f83aae",
+  "https://www.smh.com.au/rss/feed.xml": "96c70059-259b-44be-9634-a76a69b0811c",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-11-30/online-rape-academies-hiding-in-plain-sight/107337218",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-1b07-df90-a3ba-5fd7bae80000",
   "_meta": {
-    "today_date": "2026-11-29",
-    "today_sent_count": 1,
+    "today_date": "2026-11-30",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1795948026
   }
 }
