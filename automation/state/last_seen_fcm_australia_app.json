@@ -1,11 +1,11 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "3f07350b-1671-49fe-a93e-0902f588d482",
-  "https://www.smh.com.au/rss/feed.xml": "3f07350b-1671-49fe-a93e-0902f588d482",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-01/australia-first-liver-transplant-terminal-bowel-cancer-meeniyan/107399216",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-01/why-i-thrift-and-never-wear-black/107379432",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-2b11-d4c3-a5fe-af393ab50000",
+  "https://www.theage.com.au/rss/feed.xml": "f792892a-83e4-4054-9815-d42ad2c1065b",
+  "https://www.smh.com.au/rss/feed.xml": "c9587b50-798f-4f5a-aac8-56de6b1e4047",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-02/michael-caine-actor-of-italian-job-and-batman-fame-dies/106879550",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-02/sa-greyhound-industry-workers-give-evidence-inquiry/107443506",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-32e4-d76c-abe2-77fd53d80000",
   "_meta": {
-    "today_date": "2026-12-01",
+    "today_date": "2026-12-02",
     "today_sent_count": 0,
     "last_sent_timestamp": 1796038730
   }
