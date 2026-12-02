@@ -1,21 +1,21 @@
 {
-  "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en": "CBMihAFBVV95cUxPR3ktbkFfSWt4cmdMRDU0Q0RDSjVsb2cyQ1NWejNYNV9jcnJqV1JuTkN5N1JZNXFSQkh6MGg2WFk1el9uLU9VTklQTmlFRGN2VW41RUx6d3NXT3NNVC0ycDF4Q1FQVGw5MlVtSmh1WjBFUUtkX09QbnRaNDQ2QzlvUzVJa3Q",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCt4t-jeY85JegMlZ-E5UWtA": "yt:video:-DrDEfx_Q2w",
-  "https://feeds.feedburner.com/ndtvnews-top-stories": "https://www.ndtv.com/india-news/why-assams-2023-delimitation-is-in-focus-as-bill-clears-lok-sabha-12404114#publisher=newsstand",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCYPvAwZP8pZhSMW8qs7cVCw": "yt:video:-tk_YcYqdP8",
-  "https://www.thehindu.com/news/national/feeder/default.rss": "article-71765317",
-  "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-IN&gl=IN&ceid=IN:en": "CBMikgFBVV95cUxQbXJqdS1FM2hUZjljVG5wRGZYUXE3dnJya2FaanNSUmVpcUN1c2JuTEtXNi1JWWxwdlJ3Y1E3Tk5uNmE4a2ZlRUtnekFCUUZROWhpUGM4UlUxYkFCTGtpWHhGZlFPYXduWUR0NXlFdFpHRTV2dHBFZDlJNG1CYWtoc2FsYjZfX0lFc2ZDaGdBX1dXUdIBmgFBVV95cUxPYmh4MnllTURWYlZETGVMTkVkZjVpZkVyNDdOVXpibVJ2YkRSenJ0Q1NITGFocjNkSlY5TjFRU0dpS0FuSWFyTDFmM05kYndPOXJGMVRpcEliWEdfTmI0Ymc4U3RHX1dKZ3ZWblhUVVZaWkQ0cFJrSU9MUE5LdWVLV0gxd2VORXZldGdTeENlMGltTzQzZFpsM1hB",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UC7eb0FE-S0cON-qSieb_xQw": "yt:video:iscfIIC4WXA",
-  "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en": "CBMidkFVX3lxTFB2eUVEUWpUZmE5b0ZjV1FhZ1F2Y1ZqQnhNbmVYY090OWpkWHkxZGJwam1mX0JpaWk1aks0MHYtV3NDQWx1N21aTE1zSkRvU0VXanA1U0pOa29yaWd0RXBVSnpMTVRxVmlpMkZsdnJYb2JmZ2RhS2c",
-  "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en": "CBMixAFBVV95cUxNWkw0X0psanlHQTh2R0pDSlloT09FNGtGQ2ZWcDJxaVpfQ3RFRUwtT0tMQVZTd0cxbG9EcHdiZXI0MENBTUlvRXhRUHBuWnpDYlppcFd4UDY3anFNejdBUzhOTUFnemxuM2dWM1Y4emlfS3Y5a2pBSC10aDRkdG9iel9CSVZYLXEzYi1FcERUcmhMZEdQdGFMNk8tajFDZ2pqaXVGVkNVeVJPME1DS3lBZHlCYnlsNzVKSGZvMHYzRU5obFA2",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCRWFSbif-RFENbBrSiez1DA": "yt:video:nhsx-QuNG1o",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCf8w5m0YsRa8MHQ5bwSGmbw": "yt:video:vr_6HAD94RA",
-  "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en": "CBMifkFVX3lxTE8tclQzTzZaMUR3OUwyWDJsSUYzUWRRR3hXM2hDOHZwQWJlSWFlc0pZbEpPLXJjSGJ3c1pUNF9hQk9xT0NQQ0JoSlRVZ1JCeTJrV1ZxbkRlVE1pUWtNTG9TRUhoZ3dHZmtFbi1Gd0JMUVlHWGlwQTlFLWVLRjBhUQ",
-  "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en": "CBMihAFBVV95cUxPR3ktbkFfSWt4cmdMRDU0Q0RDSjVsb2cyQ1NWejNYNV9jcnJqV1JuTkN5N1JZNXFSQkh6MGg2WFk1el9uLU9VTklQTmlFRGN2VW41RUx6d3NXT3NNVC0ycDF4Q1FQVGw5MlVtSmh1WjBFUUtkX09QbnRaNDQ2QzlvUzVJa3Q",
-  "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en": "CBMipwFBVV95cUxNZ3ZfZDNkcXB3a0pKcG02aDNib3pCV2N5bTJsY3REUG1Ba1pMR1FWMEg3emxTWkJGNmhrYlhJdGxId2poZ0JCNU1vbUFWYU1FUy03ZnFHYmxBT0VxTlZMY3pWWEpoWkk1YV96SnRiaWN0V0c1cTBaWkFvMWlNSTBzaEhhMmNhMDZyZ2FwUzJyZDR5cnVtQnRSdWFwcjZxanllOXBCQ3dkRdIBrAFBVV95cUxNaWtOVzdiOVJNYkw2TmswWnowNXNscFdhb3FCTmN5aWZMQ2RSY01PcjlFU0p6R2h3TkMxRnN6bFpEY3VxRU1mZHMxcF9vMV9OdzdKbzhCVnlmZ2NmQWdTbF9abHZLR2ZBcXJ6elcydGp5UXlvdTZMcDV6SmRSOG1ZMm1oaGdpOUdQNmM0cjg3b0N4YlVPX0JxUy1qenZoR2xQcU1pOTFZM2RiWUst",
+  "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en": "CBMihgJBVV95cUxNYXlvemFKU1lSUTRQY0czSU5QWEsySUVlSzZyTGZWYk5WTWwzT1lBSXVDVkJZUWRIcHZKTDMtOEJsQnhHbU1SaGJ6VmxYMU1iTVZMT3NFOFBIZnRyc1RVbGxoaDgtUHNjSEJaWjJ5N0czQTdYNC1DOE0zc2NNanpKald4Sm1xQWsxbXFFOUNRMUs5eWRIQXFJTmhWMHZmc0l3V3FPa25KMTUwTHlBUjFsNmNGRkNCY2xOLUh6cVJ0ZTBtWDFWYnFSM0dtYksxcjNMNjRud1NScHFZX2VmZ3dmZTJQV1VfVU50RFVpZXAyWUE5a191YTk5aDdWRHpBWVhMSXNxWTN3",
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCt4t-jeY85JegMlZ-E5UWtA": "yt:video:xmB1oY3QIME",
+  "https://feeds.feedburner.com/ndtvnews-top-stories": "https://www.ndtv.com/india-news/india-joins-elite-un-club-what-drove-its-human-development-gains-12408403#publisher=newsstand",
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCYPvAwZP8pZhSMW8qs7cVCw": "yt:video:hFYdg5QmSUI",
+  "https://www.thehindu.com/news/national/feeder/default.rss": "article-71769610",
+  "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-IN&gl=IN&ceid=IN:en": "CBMihgFBVV95cUxPTVNHaDNZX1lRLVI4elJxQXVweUxHZ2tBeUZjSjRrWnhRekNSNTRBT1B1V1h0VnltYkg1RnVOWDFnQ3VadXBsNkZDNGhPTlZGWVFaVHpOTy1QdWx5UWVPcHdxVUhGN3pJT1hndlVwR3RLQWk2NzFON3BVMmRqYXJyWFk3TzUzQQ",
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UC7eb0FE-S0cON-qSieb_xQw": "yt:video:nDFw6KO_k5I",
+  "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en": "CBMizgFBVV95cUxPbVdva3VGNTNKdEVTMm9HYWx1RC0wdmp3cTNwRlhJTlJIWG8xczBJTGdEbUZHbVgydWl6bEh6SEwxV2diLS1iVGRQaDJpa2Ixdm5KWEZLVHA5WVRqZTBBOXN6VU0xb2hWNUlBVGlxVzNnc0d1RDFpVHo0bjVYZUwzR3gtaF9oaDdxM0t0a1Jtclh6VGVMTHJTUk5lTElqZnVFam4wWUdxYjdTalBtWWsyQVJqUVFSUFB2c3ZnRE9RWUVFWEpBUWVZZVprVjlSUQ",
+  "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en": "CBMioAFBVV95cUxPZC12U1lVNDA4aWJROWZPMDVCT1Vva1RBb3lBbWdvWGhVU3hYYXkxZGx2YU5OekFJSk9JNHdXQmM3ZHdoNDBNaVBzVDZSRWd4YmZBdDRMT3hVTl9EeEFGdDItc1NCQ0dQQmxVY3pXaWh6R2dOLXY5WU0ta1gxU214RGZOdUJ3UmNwcjhUSGk1dzg5aGhjck5fdVZGc2RuRnI20gGnAUFVX3lxTE1jQlpycnNQb0VKdmJTR2NJc296d2otWjBEdFVWSDdVVTZIWlA2ZHUtWWxBSFhtLWVaZVFiTlFzcHJ2VVg2WmU5V0hwSWZzZ29BRjdETzhIQjdRMlNzaC1zTVlrZElrR014OXVDczBEaDJuc1VpNlRrb09DLXV0YmJEOG9EMi1mN1JwOU1NdzZLYXVCRDRzeU5IcXdzeFlpcldmRVJiT2NV",
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCRWFSbif-RFENbBrSiez1DA": "yt:video:3WWDZC9AbBA",
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCf8w5m0YsRa8MHQ5bwSGmbw": "yt:video:zX1gpbGMxT8",
+  "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en": "CBMiwAFBVV95cUxOT3lRMzZPRWJha2duZVhVMjMxM3VGbU9CWHQyNlpvT1d0azNDejd6X1lRTTBiMnhrTHJ3cnB6VF9xbUNybTd6RjVFT1Vva0pXSXVHaWVmcUZXbXRsdU9mQ01sZDFMNTQ0QWNHVzlHVzhGaGNDV2sxMmoxdzI0M0lNZkJMQXotVUdRbmFRbFpLLTQwTTBDZmZJSjdBSTUtVGhUcFlETUozY3g5LU1ES3lyVWlaTm5tUUpZSC1RM3E5RE0",
+  "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en": "CBMi4gFBVV95cUxQX1k0Q3FNdlVUTzRxT2ttTWd5ZnVSVUYyVTMwUlo5YXMxRVl5NWJIampwT0dpR09RdzY5TFcxczgzVEk4LVM3ZTI3NzdwdkNuZWNQZU5vdmdvTDFMSVBhT0tnSTJuOElfelo3aWZzWjNxQmlvSC05RU93d2lFQmczSGR2TUltZU8yVER0QlJSLVVaWS1kemNBMi1wcHRXYjBmMTBEWHRwWFNsSmJNQXlpZ3pJcVRweXhMeWhMWUhnaU5qSmtkenc0Zkktcm1GcjVVWkhhTFl3WEd5TWJKV3BLOWZ3",
+  "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en": "CBMizAFBVV95cUxQQklleWhNeDJhMXB4Wi1FQzdPXzZHdFlDUWNobmxCbFBDd1d3NDYwVFIwX2FybkpnMnY5S3RwRVE1ZXROcWlFQm9kZnVWbHNGcl9fN193Q2R5Tk82eDVRLTNOQjRpLXFCSTkxeVZoaVdTY1JjWElUMHpRRVVSckw5QTFNc0xUQm05OGtYb09SYnVNMUdCV3NITklSQ01YVjFNZXVyUUxDeGJTMEZwNVVjcU9VcTVJWHFPYzZaRTJCS2FHVld0UVZlVmlPSjXSAdMBQVVfeXFMTTEwV0I4bVBGdEsyM1djOXc0Sm91eEZET3ZTUWhJQzMyZHNrUEFFdk5iMXg1RmtvUGFQbGdRMTVsU0kydVUxR1phZjlhMTZudXktMmpucmxWV0tpdzE1RXlaN0k0TFl0RDB0ckY3cFhLcndBbGY0VFI0ZExUMmVHbXQtbXdzdTBjbXFySUZLSjM1RndUTGstUEhEekR5VG5SUHRoMmxaQXlZSUpHRVlNblJsUTF1WDdnWFhMOVotaHd0Y0Fkd1QwWWxsMEFZUXBIUkRWVQ",
   "_meta": {
     "today_date": "2026-12-02",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1796038735
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1796227766
   }
 }
