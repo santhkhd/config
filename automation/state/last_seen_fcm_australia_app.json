@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "c31e616f-4588-4cb9-ba14-40481a2aebbf",
-  "https://www.smh.com.au/rss/feed.xml": "c31e616f-4588-4cb9-ba14-40481a2aebbf",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-04/sandy-hook-supreme-court-ar15-ban/107455764",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-3a7e-d76c-abe2-7f7feb2d0000",
+  "https://www.theage.com.au/rss/feed.xml": "d6478257-7588-4573-84dd-b8c46d4aa2b8",
+  "https://www.smh.com.au/rss/feed.xml": "d6478257-7588-4573-84dd-b8c46d4aa2b8",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-04/scrymgour-demands-alpurrurulam-police-presence-after-alleged-dv/107455086",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-3e2a-d298-afe3-3e6ac0750000",
   "_meta": {
-    "today_date": "2026-12-03",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1796227760
+    "today_date": "2026-12-04",
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1796377444
   }
 }
