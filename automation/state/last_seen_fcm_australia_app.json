@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "d6930462-f36c-443e-a8fe-ada51f7195dc",
-  "https://www.smh.com.au/rss/feed.xml": "d6930462-f36c-443e-a8fe-ada51f7195dc",
+  "https://www.theage.com.au/rss/feed.xml": "91e289f7-1cae-453a-97fd-3666b9025cb0",
+  "https://www.smh.com.au/rss/feed.xml": "91e289f7-1cae-453a-97fd-3666b9025cb0",
   "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-05/sydney-sixers-perth-scorchers-wbbl-final/107466180",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-06/vic-treaty-repeal-economic-benefits-modelling-report/107463852",
   "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-4596-d4c3-a5fe-c5bf57120000",
   "_meta": {
-    "today_date": "2026-12-05",
-    "today_sent_count": 1,
+    "today_date": "2026-12-06",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1796467486
   }
 }
