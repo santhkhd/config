@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "58599dd2-f79f-4036-a3b7-062aa9fe8ca9",
-  "https://www.smh.com.au/rss/feed.xml": "58599dd2-f79f-4036-a3b7-062aa9fe8ca9",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-07/christian-porter-questioned-lawyers-wa-letter-opposing-silk-bid/107470036",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-07/brick-wall-collapses-on-popular-sydney-cafe/107472106",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-4fd4-d695-afb3-5fdfd5c70000",
+  "https://www.theage.com.au/rss/feed.xml": "a6244aea-e436-4bea-b832-728d57a7aa2f",
+  "https://www.smh.com.au/rss/feed.xml": "a6244aea-e436-4bea-b832-728d57a7aa2f",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-08/federal-politics-live-blog-andrew-charlton-cgt/107472796",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-08/takashi-murakami-when-the-mountain-is-high-the-moon-rises-higher/107472052",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-52b7-d49a-a3f7-76bf67e20000",
   "_meta": {
-    "today_date": "2026-12-07",
-    "today_sent_count": 1,
+    "today_date": "2026-12-08",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1796643409
   }
 }
