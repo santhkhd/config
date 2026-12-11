@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "525388b7-c07e-481a-a91c-4c76e7e6bfb8",
-  "https://www.smh.com.au/rss/feed.xml": "525388b7-c07e-481a-a91c-4c76e7e6bfb8",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-5f06-dc1a-a9ba-df0f0b4b0000",
+  "https://www.theage.com.au/rss/feed.xml": "3473b05a-1af6-4fcf-8c36-1cb5dad34e7d",
+  "https://www.smh.com.au/rss/feed.xml": "3473b05a-1af6-4fcf-8c36-1cb5dad34e7d",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-11/albanese-to-meet-with-ai-top-bosses/107490202",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-63b6-d3bf-a3a6-f7f7aa830000",
   "_meta": {
-    "today_date": "2026-12-10",
+    "today_date": "2026-12-11",
     "today_sent_count": 1,
-    "last_sent_timestamp": 1796871921
+    "last_sent_timestamp": 1796980710
   }
 }
