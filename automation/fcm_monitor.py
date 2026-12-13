@@ -89,21 +89,12 @@ def send_fcm_topic_notification(topic, title, message, link=None, image_url=None
     }
 
     try:
+        # Send data-only high-priority payload so MyFirebaseMessageService handles both
+        # foreground and background delivery (rich BigPicture, Watch Now CTA, parent back-stack)
         fcm_message = messaging.Message(
-            notification=messaging.Notification(
-                title=title,
-                body=message,
-                image=image_url if image_url else None
-            ),
             data=data_payload,
             android=messaging.AndroidConfig(
                 priority='high',
-                notification=messaging.AndroidNotification(
-                    color=accent_color,
-                    default_sound=True,
-                    default_vibrate_timings=True,
-                    image=image_url if image_url else None
-                )
             ),
             topic=topic
         )
@@ -303,7 +294,7 @@ def monitor_fcm_app(app_config):
                     score += 50
                     break
 
-            for kw in ['trailer', 'teaser', 'review', 'breaking', 'official', 'exclusive', 'episode', 'live']:
+            for kw in ['trailer', 'teaser', 'review', 'breaking', 'official', 'exclusive', 'episode', 'live', 'ott', 'malayalam', 'song', 'comedy', 'full movie', 'hit', 'release']:
                 if kw in title_lower:
                     score += 25
 

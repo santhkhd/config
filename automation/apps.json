@@ -8,12 +8,9 @@
     "env_rest_key": "MALAYALAM_ONESIGNAL_REST_KEY",
     "accent_color": "FFE11D48",
     "emoji": "🎬",
-    "daily_limit": 5,
+    "daily_limit": 6,
     "min_gap_hours": 2,
-    "active_hours": [
-      8,
-      22
-    ],
+    "active_hours": [7, 22],
     "priority_channels": [
       "Karikku",
       "Saregama Malayalam",
@@ -36,10 +33,7 @@
     "emoji": "📺",
     "daily_limit": 5,
     "min_gap_hours": 2,
-    "active_hours": [
-      8,
-      22
-    ],
+    "active_hours": [8, 22],
     "priority_channels": [
       "Sun TV",
       "Vijay Television",
@@ -59,10 +53,7 @@
     "emoji": "🍿",
     "daily_limit": 5,
     "min_gap_hours": 2,
-    "active_hours": [
-      8,
-      22
-    ]
+    "active_hours": [8, 22]
   },
   {
     "app_id": "com_usanewspapers_localnews_weather",

@@ -142,15 +142,15 @@
         "native_ad_style_product_list": "medium",
         "native_ad_index": 6,
         "interstitial_ad_on_list_item_click": true,
-        "interstitial_ad_interval_on_list_item_click": 8,
+        "interstitial_ad_interval_on_list_item_click": 2,
         "placement": {
             "banner_home": true,
             "interstitial_drawer_menu": true,
             "interstitial_web_page_link": true,
             "native_drawer_menu": true,
             "native_exit_dialog": true,
-            "app_open_ad_on_start": false,
-            "app_open_ad_on_resume": false
+            "app_open_ad_on_start": true,
+            "app_open_ad_on_resume": true
         }
     },
     "youtube_channels": [
