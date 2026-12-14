@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "539bf22f-95fb-4ae1-99ff-63c6fa5d5301",
-  "https://www.smh.com.au/rss/feed.xml": "539bf22f-95fb-4ae1-99ff-63c6fa5d5301",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-13/nsw-two-die-three-critically-ill-epik-music-festival-/107493830",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-13/songs-for-bondi-commemorations-melbourne-jewish-community/107489228",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-6e19-db30-a9b7-6edb4a6d0000",
+  "https://www.theage.com.au/rss/feed.xml": "75d7e522-a22d-4773-8e8c-b86aa7e553c9",
+  "https://www.smh.com.au/rss/feed.xml": "74ed8719-b322-4a68-8e99-2924753a4205",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-14/detroit-lions-safety-chuck-clark-ejected-nfl-week-14/107495916",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-7161-d4cc-adb2-f7ed2f430000",
   "_meta": {
-    "today_date": "2026-12-13",
-    "today_sent_count": 1,
+    "today_date": "2026-12-14",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1797150989
   }
 }
