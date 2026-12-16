@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "a0bc812e-fdaf-48b7-b11e-c48259e6e7d0",
-  "https://www.smh.com.au/rss/feed.xml": "a0bc812e-fdaf-48b7-b11e-c48259e6e7d0",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-15/australia-cannot-defend-itself-without-us-help/107503800",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-792e-d5ed-a3bf-f97e712a0000",
+  "https://www.theage.com.au/rss/feed.xml": "e266ef5f-d635-48c2-8c08-748d93800f49",
+  "https://www.smh.com.au/rss/feed.xml": "e266ef5f-d635-48c2-8c08-748d93800f49",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-16/stark-contrasts-emerge-among-trump-xi-at-g20-summit/107506056",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-16/pm-unapproved-temper-trap-song-sparks-criticism/107507740",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-7b1b-dce6-a9a7-fb9f43000000",
   "_meta": {
-    "today_date": "2026-12-15",
+    "today_date": "2026-12-16",
     "today_sent_count": 1,
-    "last_sent_timestamp": 1797338541
+    "last_sent_timestamp": 1797402900
   }
 }
