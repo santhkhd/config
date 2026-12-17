@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "2b7a8944-e7af-4a6a-9b00-cee7b860a1fc",
-  "https://www.smh.com.au/rss/feed.xml": "2b7a8944-e7af-4a6a-9b00-cee7b860a1fc",
+  "https://www.theage.com.au/rss/feed.xml": "1d313055-0c16-4789-953b-93fd1ee3670f",
+  "https://www.smh.com.au/rss/feed.xml": "1d313055-0c16-4789-953b-93fd1ee3670f",
   "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-17/inside-a-scam-monetising-woolworths-hack/107478046",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-17/-preschool-suspended-children-injured-in-playground/107513326",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-81ec-d717-a9f3-e3ff02850000",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-8177-da18-abf7-db7f40a10000",
   "_meta": {
     "today_date": "2026-12-17",
-    "today_sent_count": 1,
-    "last_sent_timestamp": 1797486957
+    "today_sent_count": 2,
+    "last_sent_timestamp": 1797513022
   }
 }
