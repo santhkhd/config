@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "6fc87186-12c3-4e94-ba0d-cdd1550e4b1f",
-  "https://www.smh.com.au/rss/feed.xml": "6fc87186-12c3-4e94-ba0d-cdd1550e4b1f",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-18/historical-sex-charges-brisbane-doctor/107516756",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-866b-d339-adf3-ae7b01130000",
+  "https://www.theage.com.au/rss/feed.xml": "12795caf-2438-465a-84a2-4564b87109e9",
+  "https://www.smh.com.au/rss/feed.xml": "12795caf-2438-465a-84a2-4564b87109e9",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-8762-d5ed-a3bf-c776daac0000",
   "_meta": {
     "today_date": "2026-12-18",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1797513022
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1797586783
   }
 }
