@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "9ce15843-151e-435d-8b2b-46ce0cfe0b7e",
-  "https://www.smh.com.au/rss/feed.xml": "9ce15843-151e-435d-8b2b-46ce0cfe0b7e",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-8c68-d339-adf3-ac7a713b0000",
+  "https://www.theage.com.au/rss/feed.xml": "27678643-8c54-4f69-8224-08013945488a",
+  "https://www.smh.com.au/rss/feed.xml": "27678643-8c54-4f69-8224-08013945488a",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-8fdd-dce6-a9a7-efdf9c880000",
   "_meta": {
-    "today_date": "2026-12-19",
-    "today_sent_count": 2,
+    "today_date": "2026-12-20",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1797683343
   }
 }
