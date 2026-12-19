@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "9144f889-c651-44e9-a4ab-51639b176cba",
-  "https://www.smh.com.au/rss/feed.xml": "9144f889-c651-44e9-a4ab-51639b176cba",
+  "https://www.theage.com.au/rss/feed.xml": "6bfccbae-02a9-4881-ae75-c3f7b11bbfbc",
+  "https://www.smh.com.au/rss/feed.xml": "6bfccbae-02a9-4881-ae75-c3f7b11bbfbc",
   "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-19/road-safety-message-for-festive-season-two-deaths-in-sa-roads/107519970",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-8b7b-d8c9-adbf-cbff02580000",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-8c68-d339-adf3-ac7a713b0000",
   "_meta": {
     "today_date": "2026-12-19",
-    "today_sent_count": 1,
-    "last_sent_timestamp": 1797660882
+    "today_sent_count": 2,
+    "last_sent_timestamp": 1797683343
   }
 }
