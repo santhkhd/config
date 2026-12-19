@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "88e4f211-0beb-452d-8253-8965b506de29",
-  "https://www.smh.com.au/rss/feed.xml": "88e4f211-0beb-452d-8253-8965b506de29",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-8b76-d035-a5e3-8f7702290000",
+  "https://www.theage.com.au/rss/feed.xml": "9144f889-c651-44e9-a4ab-51639b176cba",
+  "https://www.smh.com.au/rss/feed.xml": "9144f889-c651-44e9-a4ab-51639b176cba",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-19/road-safety-message-for-festive-season-two-deaths-in-sa-roads/107519970",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-8b7b-d8c9-adbf-cbff02580000",
   "_meta": {
     "today_date": "2026-12-19",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1797610592
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1797660882
   }
 }
