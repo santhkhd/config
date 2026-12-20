@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "98bcaaf0-58f8-4809-bb27-cfe57d4427f6",
-  "https://www.smh.com.au/rss/feed.xml": "98bcaaf0-58f8-4809-bb27-cfe57d4427f6",
+  "https://www.theage.com.au/rss/feed.xml": "751aabfc-6ea4-4304-9aa2-07fe7b252591",
+  "https://www.smh.com.au/rss/feed.xml": "751aabfc-6ea4-4304-9aa2-07fe7b252591",
   "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
   "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-9167-d368-a5f6-bd6701200000",
   "_meta": {
     "today_date": "2026-12-20",
-    "today_sent_count": 1,
-    "last_sent_timestamp": 1797747832
+    "today_sent_count": 2,
+    "last_sent_timestamp": 1797773020
   }
 }
