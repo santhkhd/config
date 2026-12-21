@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "70f9a30f-6dfd-4c8d-93ce-42092fd0ac8e",
-  "https://www.smh.com.au/rss/feed.xml": "70f9a30f-6dfd-4c8d-93ce-42092fd0ac8e",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-398d-d1fc-adb6-3bada76c0000",
+  "https://www.theage.com.au/rss/feed.xml": "87f91d32-69f0-4bab-9132-78d93c573ed8",
+  "https://www.smh.com.au/rss/feed.xml": "87f91d32-69f0-4bab-9132-78d93c573ed8",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-21/woman-faces-court-after-being-charged-with-running-over-man/107525166",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-971c-d5ed-a3bf-d77edb710000",
   "_meta": {
     "today_date": "2026-12-21",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1797773020
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1797843457
   }
 }
