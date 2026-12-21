@@ -1,9 +1,9 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "f6fdb861-bf52-4ed1-891e-d081938afd3b",
-  "https://www.smh.com.au/rss/feed.xml": "f6fdb861-bf52-4ed1-891e-d081938afd3b",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-94de-d339-adf3-bcfe2d800000",
+  "https://www.theage.com.au/rss/feed.xml": "70f9a30f-6dfd-4c8d-93ce-42092fd0ac8e",
+  "https://www.smh.com.au/rss/feed.xml": "70f9a30f-6dfd-4c8d-93ce-42092fd0ac8e",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-398d-d1fc-adb6-3bada76c0000",
   "_meta": {
     "today_date": "2026-12-21",
     "today_sent_count": 0,
