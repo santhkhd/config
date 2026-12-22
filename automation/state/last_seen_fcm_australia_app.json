@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "28569b80-dda3-4d86-ae63-4762071fed63",
-  "https://www.smh.com.au/rss/feed.xml": "28569b80-dda3-4d86-ae63-4762071fed63",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-22/man-charged-over-alleged-axe-attack-appears-in-court/107526798",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-981e-dce6-a9a7-fa9f5f770000",
+  "https://www.theage.com.au/rss/feed.xml": "352fa9f4-45a5-4623-b293-e9278e7b6795",
+  "https://www.smh.com.au/rss/feed.xml": "352fa9f4-45a5-4623-b293-e9278e7b6795",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-9bdd-d368-a5f6-bfdf30220000",
   "_meta": {
     "today_date": "2026-12-22",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1797843457
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1797929857
   }
 }
