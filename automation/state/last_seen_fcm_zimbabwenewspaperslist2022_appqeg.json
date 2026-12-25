@@ -7,14 +7,14 @@
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCxiW1iTMYgjyh7Qgkiyj2PQ": "yt:video:33XCgoSX5BA",
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCrCiK3Ej1lDggxiYG1tmnCw": "yt:video:cT7Hlch3YWg",
   "https://dailynews.co.zw/feed/": "https://dailynews.co.zw/?p=284537",
-  "https://www.newzimbabwe.com/feed/": "https://www.newzimbabwe.com/?p=306416",
+  "https://www.newzimbabwe.com/feed/": "https://www.newzimbabwe.com/?p=306457",
   "https://www.techzim.co.zw/feed/": "https://www.techzim.co.zw/?p=2347203",
   "https://masvingomirror.com/feed/": "https://www.masvingomirror.com/?p=55470",
   "https://263chat.com/feed/": "https://www.263chat.com/?p=116670",
   "https://fingaz.co.zw/feed/": "https://fingaz.co.zw/?p=334292",
   "_meta": {
     "today_date": "2026-12-25",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1798111856
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1798178622
   }
 }
