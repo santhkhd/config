@@ -3,7 +3,9 @@
   "github_cdn_base_url": "https://cdn.jsdelivr.net/gh/santhkhd/config@main/news/zimbabwenewspaperslist2022.appqeg/",
   "github_raw_base_url": "https://raw.githubusercontent.com/santhkhd/config/main/news/zimbabwenewspaperslist2022.appqeg/",
   "app": {
-    "status": true,
+    "status": false,
+    "min_version_code": 14,
+    "force_update": true,
     "toolbar": true,
     "navigation_drawer": true,
     "geolocation": false,
@@ -14,7 +16,7 @@
     "privacy_policy_url": "privacy_policy.html",
     "more_apps_url": "https://play.google.com/store/apps/developer?id=SanTech+Media",
     "webview_disclaimer_active": false,
-    "redirect_url": ""
+    "redirect_url": "https://play.google.com/store/apps/details?id=zimbabwenewspaperslist2022.appqeg"
   },
   "intro": {
     "status": false,
@@ -101,7 +103,7 @@
     "native_ad_style_drawer_menu": "medium",
     "native_ad_style_exit_dialog": "medium",
     "native_ad_style_product_list": "medium",
-    "native_ad_index": 6,
+    "native_ad_index": 8,
     "interstitial_ad_on_list_item_click": false,
     "interstitial_ad_interval_on_list_item_click": 8,
     "placement": {
@@ -109,9 +111,9 @@
       "interstitial_drawer_menu": true,
       "interstitial_web_page_link": false,
       "native_drawer_menu": true,
-      "native_exit_dialog": true,
-      "app_open_ad_on_start": true,
-      "app_open_ad_on_resume": true
+      "native_exit_dialog": false,
+      "app_open_ad_on_start": false,
+      "app_open_ad_on_resume": false
     }
   },
   "youtube_channels": [
