@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "c0d30488-b8c8-49ff-b83b-c16c4fdcb4a5",
-  "https://www.smh.com.au/rss/feed.xml": "c0d30488-b8c8-49ff-b83b-c16c4fdcb4a5",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-b05a-d786-a9ee-f75fe7490000",
+  "https://www.theage.com.au/rss/feed.xml": "20eb2a6d-32b8-4d89-b149-bb7327372a21",
+  "https://www.smh.com.au/rss/feed.xml": "20eb2a6d-32b8-4d89-b149-bb7327372a21",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-b14d-dd71-a1ae-fbfdcbda0000",
   "_meta": {
     "today_date": "2026-12-26",
-    "today_sent_count": 1,
-    "last_sent_timestamp": 1798264575
+    "today_sent_count": 2,
+    "last_sent_timestamp": 1798290474
   }
 }
