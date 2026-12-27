@@ -1,10 +1,10 @@
 {
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCt4t-jeY85JegMlZ-E5UWtA": "yt:video:S0nXapXvCGA",
-  "https://www.aajtak.in/rssfeeds/?id=home": "https://www.aajtak.in/world/story/israeli-army-attacks-hezbollah-chief-bilal-abu-issa-mount-lebanon-ntc-acwi-dskc-2732041-2026-12-27?utm_source=rssfeed",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCq-Fj5jknLsUf-MWSy4_brA": "yt:video:unrCOPsPP7E",
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCt4t-jeY85JegMlZ-E5UWtA": "yt:video:inlYRs-P-eE",
+  "https://www.aajtak.in/rssfeeds/?id=home": "https://www.aajtak.in/elections/assembly-chunav/story/mohammed-shami-jayant-chaudhary-playing-cricket-up-election-rld-entry-ntc-amkr-rpti-2732229-2026-12-27?utm_source=rssfeed",
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCq-Fj5jknLsUf-MWSy4_brA": "yt:video:TS5YkkWquWE",
   "_meta": {
     "today_date": "2026-12-27",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1798290437
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1798361525
   }
 }
