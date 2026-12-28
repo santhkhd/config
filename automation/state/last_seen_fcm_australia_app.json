@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "e7c8193a-02e0-41dd-8330-2dfa96077ca9",
-  "https://www.smh.com.au/rss/feed.xml": "e7c8193a-02e0-41dd-8330-2dfa96077ca9",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-28/australia-new-zealand-boxing-day-test-day-three-analysis/107540452",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-bb83-d5ed-a3bf-fbf7b01a0000",
+  "https://www.theage.com.au/rss/feed.xml": "4aceda0e-b35a-411b-b37e-208fd14a83b5",
+  "https://www.smh.com.au/rss/feed.xml": "4aceda0e-b35a-411b-b37e-208fd14a83b5",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-29/sexual-assault-support-service-sass-marks-40-years/107527804",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a1-c312-d453-a7e3-ffbbc36b0000",
   "_meta": {
-    "today_date": "2026-12-28",
-    "today_sent_count": 1,
+    "today_date": "2026-12-29",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1798445349
   }
 }
