@@ -9,12 +9,12 @@
   "https://dailynews.co.zw/feed/": "https://dailynews.co.zw/?p=284561",
   "https://www.newzimbabwe.com/feed/": "https://www.newzimbabwe.com/?p=306488",
   "https://www.techzim.co.zw/feed/": "https://www.techzim.co.zw/?p=2347203",
-  "https://masvingomirror.com/feed/": "https://www.masvingomirror.com/?p=55722",
+  "https://masvingomirror.com/feed/": "https://www.masvingomirror.com/?p=55653",
   "https://263chat.com/feed/": "https://www.263chat.com/?p=116673",
   "https://fingaz.co.zw/feed/": "https://fingaz.co.zw/?p=334314",
   "_meta": {
     "today_date": "2026-12-28",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1798387995
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1798445340
   }
 }
