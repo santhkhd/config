@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "4eada885-07cd-4dd5-9816-f1ac1cd7e484",
-  "https://www.smh.com.au/rss/feed.xml": "4eada885-07cd-4dd5-9816-f1ac1cd7e484",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-c4ed-dc1e-a9e2-c5fd69170000",
+  "https://www.theage.com.au/rss/feed.xml": "c1978ff8-dfee-45d5-b73f-b022b554d856",
+  "https://www.smh.com.au/rss/feed.xml": "c1978ff8-dfee-45d5-b73f-b022b554d856",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-c877-d8f6-abee-cdf7ee8d0000",
   "_meta": {
-    "today_date": "2026-12-30",
-    "today_sent_count": 1,
+    "today_date": "2026-12-31",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1798617376
   }
 }
