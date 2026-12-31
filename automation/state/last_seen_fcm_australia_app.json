@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "c1978ff8-dfee-45d5-b73f-b022b554d856",
-  "https://www.smh.com.au/rss/feed.xml": "c1978ff8-dfee-45d5-b73f-b022b554d856",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-c877-d8f6-abee-cdf7ee8d0000",
+  "https://www.theage.com.au/rss/feed.xml": "b3da4cb3-bb86-4779-9708-20edb12f5296",
+  "https://www.smh.com.au/rss/feed.xml": "b3da4cb3-bb86-4779-9708-20edb12f5296",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-c988-d8f6-abee-cdae59ff0000",
   "_meta": {
     "today_date": "2026-12-31",
-    "today_sent_count": 0,
-    "last_sent_timestamp": 1798617376
+    "today_sent_count": 1,
+    "last_sent_timestamp": 1798685104
   }
 }
