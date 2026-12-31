@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "b3da4cb3-bb86-4779-9708-20edb12f5296",
-  "https://www.smh.com.au/rss/feed.xml": "b3da4cb3-bb86-4779-9708-20edb12f5296",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-c988-d8f6-abee-cdae59ff0000",
+  "https://www.theage.com.au/rss/feed.xml": "694aefa1-904b-4653-bbcf-20fc60ef0dfd",
+  "https://www.smh.com.au/rss/feed.xml": "694aefa1-904b-4653-bbcf-20fc60ef0dfd",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-ca81-d786-a9ee-ef97551d0000",
   "_meta": {
     "today_date": "2026-12-31",
-    "today_sent_count": 1,
-    "last_sent_timestamp": 1798685104
+    "today_sent_count": 2,
+    "last_sent_timestamp": 1798714775
   }
 }
