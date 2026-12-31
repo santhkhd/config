@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "694aefa1-904b-4653-bbcf-20fc60ef0dfd",
-  "https://www.smh.com.au/rss/feed.xml": "694aefa1-904b-4653-bbcf-20fc60ef0dfd",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552",
+  "https://www.theage.com.au/rss/feed.xml": "a587cfcb-db8a-4420-ae54-7033a4828d78",
+  "https://www.smh.com.au/rss/feed.xml": "a587cfcb-db8a-4420-ae54-7033a4828d78",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596",
   "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-ca81-d786-a9ee-ef97551d0000",
   "_meta": {
-    "today_date": "2026-12-31",
-    "today_sent_count": 2,
+    "today_date": "2027-01-01",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1798714775
   }
 }
