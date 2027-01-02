@@ -1,10 +1,10 @@
 {
   "https://www.theindependent.co.zw/feed/": "https://zimbabwe-independent.com/?p=200063080",
-  "https://www.newsday.co.zw/feed/": "https://news-days.com/?p=435283",
+  "https://www.newsday.co.zw/feed/": "https://news-days.com/?p=435288",
   "https://www.thestandard.co.zw/feed/": "https://thestandard.co.zw/?p=128973",
   "https://miningzimbabwe.com/feed/": "https://miningzimbabwe.com/?p=39751",
   "https://tellzim.com/feed/": "https://tellzim.com/?p=29899",
-  "https://www.youtube.com/feeds/videos.xml?channel_id=UCxiW1iTMYgjyh7Qgkiyj2PQ": "yt:video:1iXb765WtGM",
+  "https://www.youtube.com/feeds/videos.xml?channel_id=UCxiW1iTMYgjyh7Qgkiyj2PQ": "yt:video:skRy7F74JJw",
   "https://www.youtube.com/feeds/videos.xml?channel_id=UCrCiK3Ej1lDggxiYG1tmnCw": "yt:video:cT7Hlch3YWg",
   "https://dailynews.co.zw/feed/": "https://dailynews.co.zw/?p=284660",
   "https://www.newzimbabwe.com/feed/": "https://www.newzimbabwe.com/?p=306679",
@@ -13,8 +13,8 @@
   "https://263chat.com/feed/": "https://www.263chat.com/?p=116692",
   "https://fingaz.co.zw/feed/": "https://fingaz.co.zw/?p=334319",
   "_meta": {
-    "today_date": "2027-01-02",
-    "today_sent_count": 2,
+    "today_date": "2027-01-03",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1798900255
   }
 }

@@ -1,12 +1,12 @@
 {
-  "https://www.theage.com.au/rss/feed.xml": "534132c0-34fa-437c-bb17-a9a1e1e95a5e",
-  "https://www.smh.com.au/rss/feed.xml": "534132c0-34fa-437c-bb17-a9a1e1e95a5e",
-  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2027-01-02/us-israel-attack-on-iran-targets-supreme-leader/107551406",
-  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-d4c7-d786-a9ee-f7d735a40000",
+  "https://www.theage.com.au/rss/feed.xml": "6795425b-c5bb-43ef-9be0-e0e52a713b96",
+  "https://www.smh.com.au/rss/feed.xml": "6795425b-c5bb-43ef-9be0-e0e52a713b96",
+  "https://www.abc.net.au/news/feed/45910/rss.xml": "https://www.abc.net.au/news/2027-01-03/donald-trump-says-iran-supreme-leader-khamenei-killed/107551798",
+  "https://www.abc.net.au/news/feed/51120/rss.xml": "https://www.abc.net.au/news/2027-01-03/george-bass-surfboat-marathon-2027/107545442",
+  "https://www.sbs.com.au/news/topic/latest/feed": "000001a2-3a5c-d76c-abe2-7f7de6040000",
   "_meta": {
-    "today_date": "2027-01-02",
-    "today_sent_count": 2,
+    "today_date": "2027-01-03",
+    "today_sent_count": 0,
     "last_sent_timestamp": 1798900268
   }
 }
